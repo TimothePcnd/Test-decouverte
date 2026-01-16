@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Découverte du milieu</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- Styles principaux -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+<!-- Carte -->
+<div id="map"></div>
+
+<!-- Image logo -->
+<div id="logo">
+    <a href="https://www.loireavelo.fr/">
+        <img src="images/La_Loire_a_velo_Logo.png" alt="Logo Loire à vélo">
+    </a>
+    <a href="https://www.val-de-loire-41.com/">
+        <img src="images/RVB-ValdeLoire-Horizontal-Quadri.jpg" alt="Logo Val de Loire" >
+    </a>
+    <img src="images/info-icon.png" alt="Icone d'information de la page ">
+</div>
+
+<!-- Popup fullscreen -->
+<div id="popup-fullscreen" class="hidden">
+    <div class="popup-inner">
+        <button id="popup-close-btn">×</button>
+        <div id="popup-content-html"></div>
+    </div>
+</div>
+
+<!-- JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

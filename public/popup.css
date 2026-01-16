@@ -1,0 +1,269 @@
+/* ======================== Popup fullscreen ======================== */
+#popup-fullscreen {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+}
+
+#popup-fullscreen.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* ======================== Conteneur interne ======================== */
+
+
+/* ======================== Popup content ======================== */
+
+@media (orientation: portrait) {
+
+    .popup-inner {
+        position: relative;
+        background-color: #fff;
+        border-radius: 12px;
+        max-width: 80%;
+        max-height: 90%;
+        overflow-y: auto;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        display: flex;
+        flex-direction: column; /* Portrait par défaut */
+        gap: 20px;
+    }
+
+    .popup-inner {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+
+    }
+
+    .popup-content{
+        display: flex;
+        flex-direction: column;
+        width: 700px;
+    }
+
+    .popup-img {
+        width: 100%;
+        height: 550px;
+        object-fit: cover;
+    }
+
+    .popup-text{
+        padding: 30px 10px 30px 30px;
+    }
+
+    .popup-text h2 {
+        margin: 0;
+        color: #333;
+        margin: 15px 0px;
+        font-size: 46px;
+    }
+
+    .popup-text  span {
+        font-size: 40px;
+    }
+
+    .popup-text-scroll {
+        max-width: 600px;
+        font-size: 36px;
+        line-height: 1.4;
+        overflow-y: scroll;
+        height: 340px;
+    }
+
+    .popup-text-scroll-aoc {
+        max-width: 600px;
+        font-size: 36px;
+        line-height: 1.4;
+        overflow-y: scroll;
+        height: 340px;
+    }
+
+
+    .popup-link {
+        font-size: 32px;
+        display: inline-block;
+        padding: 50px 0 40px 0;
+        color: black;
+        text-transform: uppercase;
+        text-underline-offset: 6px;
+        font-weight: bold;
+    }
+
+    .popup-logo {
+        display: flex;
+        justify-content: left;
+        gap: 30px;
+    }
+
+    .popup-logo img {
+        width: auto;
+        height: 75px;
+    }
+
+    .popup-logo-aoc {
+        display: flex;
+        justify-content: left;
+        gap: 30px;
+    }
+
+    .popup-logo-aoc img {
+        width: auto;
+        height: 75px;
+    }
+
+    /* ======================== Bouton de fermeture ======================== */
+    #popup-close-btn {
+        position: absolute;
+        background: transparent;
+        border: none;
+        font-size: 5rem;
+        color: #ffffff;
+        cursor: pointer;
+        transition: color 0.3s ease;
+        left: 20px;
+        top: 5px;
+        text-align: right;
+    }
+
+    #popup-close-btn:hover {
+        color: #007BFF;
+    }
+}
+
+/* ======================== FORMAT LANDSCAPE ======================== */
+@media (orientation: landscape) {
+
+    /* Centrer la popup en paysage */
+    .popup-inner {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 70%;
+        max-width: 1100px;
+    }
+
+    /* L'image à gauche et le texte à droite */
+    .popup-content {
+        background-color: #fff;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        height: 400px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+
+    .popup-img {
+        object-fit: cover;
+        border-radius: 30px;
+        padding: 20px 20px ;
+    }
+
+    .popup-text {
+        margin-top: 10px;
+    }
+
+    .popup-text h2 {
+        font-size: 32px;
+    }
+
+    .popup-text  span {
+        font-size: 24px;
+    }
+
+    .popup-text-scroll {
+        max-width: 550px;
+        font-size: 20px;
+        line-height: 1.4;
+        overflow-y: scroll;
+        height: 200px;
+    }
+
+    .popup-text-scroll-aoc {
+        max-width: 550px;
+        font-size: 20px;
+        line-height: 1.4;
+        overflow-y: scroll;
+        height: 150px;
+    }
+
+    .popup-container-lien {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 30px 0 0 0;
+    }
+
+    .popup-site-lien {
+        display: flex;
+        align-items: center;
+    }
+
+    .popup-link {
+        font-size: 16px;
+        line-height: 1.4;
+        display: inline-block;
+        color: black;
+        text-transform: uppercase;
+        text-underline-offset: 6px;
+        font-weight: bold;
+    }
+
+    .popup-logo {
+        display: flex;
+        justify-content: right;
+        gap: 20px;
+    }
+
+    .popup-logo img {
+        width: auto;
+        height: 45px;
+    }
+
+    .popup-logo-aoc {
+        display: flex;
+        justify-content: right;
+        gap: 15px;
+        margin-right: 75px;
+    }
+
+    .popup-logo-aoc img {
+        width: auto;
+        height: 45px;
+    }
+
+    /* ======================== Bouton de fermeture ======================== */
+    #popup-close-btn {
+        position: absolute;
+        top: 5px;
+        right: 15px;
+        background: transparent;
+        border: none;
+        font-size: 2.5rem;
+        color: #333;
+        cursor: pointer;
+        transition: color 0.3s ease;
+    }
+
+    #popup-close-btn:hover {
+        color: #007BFF;
+    }
+
+}
+
+

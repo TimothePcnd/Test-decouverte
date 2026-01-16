@@ -1,0 +1,80 @@
+/* Corps */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    font-family: Lato, sans-serif;
+    background-color: #f0f0f0;
+}
+
+/* Carte Leaflet */
+#map {
+    width: 100vw;
+    height: 100vh;
+}
+
+/* ======================== FORMAT LANDSCAPE ======================== */
+@media (orientation: landscape) {
+    /* Pour l'image par défaut en mode paysage, on l'agrandit */
+    #map {
+        transform: scale(1.7); /* Zoomer l'image pour qu'elle remplisse mieux l'écran */
+        transform-origin: center center;
+    }
+
+    /* ======================= IMAGE LOGO ====================== */
+
+    #logo {
+        position: fixed;
+        bottom: 15px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        z-index: 1000; /* Au-dessus de la carte Leaflet */
+        background: #ffffff;
+        padding: 10px 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    #logo img {
+        height: 60px;
+        width: auto;
+    }
+}
+
+/* ======================== FORMAT PORTRAIT ======================== */
+@media (orientation: portrait) {
+    body {
+        font-size: 1.6rem; /* Augmenter encore plus la taille des polices en portrait */
+    }
+
+    /* ======================= IMAGE LOGO ====================== */
+
+    #logo {
+        position: fixed;
+        bottom: 40px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        z-index: 1000; /* Au-dessus de la carte Leaflet */
+        background: #ffffff;
+        padding: 10px 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    #logo img {
+        height: 100px;
+        width: auto;
+    }
+
+}
+
+
+
+
