@@ -1,17 +1,19 @@
 /* Corps */
-body, html {
+body {
     margin: 0;
     padding: 0;
-    height: 100%;
-    width: 100%;
+    overflow: hidden;
     font-family: Lato, sans-serif;
-    background-color: #f0f0f0;
 }
 
-/* Carte Leaflet */
 #map {
+    position: absolute;
+    top: 0;
+    left: 0;
     width: 100vw;
     height: 100vh;
+    margin: 0;
+    padding: 0;
 }
 
 /* ======================== FORMAT LANDSCAPE ======================== */
@@ -24,15 +26,22 @@ body, html {
 
     /* ======================= IMAGE LOGO ====================== */
 
-    #logo {
+    #container-logo {
         position: fixed;
         bottom: 15px;
         left: 50%;
         transform: translateX(-50%);
         display: flex;
+        flex-direction: row;
+        gap: 30px;
+        align-items: center;
+        z-index: 1000;
+    }
+
+    #logo {
+        display: flex;
         gap: 20px;
         align-items: center;
-        z-index: 1000; /* Au-dessus de la carte Leaflet */
         background: #ffffff;
         padding: 10px 20px;
         border-radius: 8px;
@@ -40,6 +49,20 @@ body, html {
     }
 
     #logo img {
+        height: 60px;
+        width: auto;
+    }
+
+    #info {
+        display: flex;
+        align-items: center;
+        background: #ffffff;
+        padding: 10px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    #info img {
         height: 60px;
         width: auto;
     }
@@ -53,15 +76,22 @@ body, html {
 
     /* ======================= IMAGE LOGO ====================== */
 
-    #logo {
+    #container-logo {
         position: fixed;
-        bottom: 40px;
+        bottom: 15px;
         left: 50%;
         transform: translateX(-50%);
         display: flex;
+        flex-direction: row;
+        gap: 30px;
+        align-items: center;
+        z-index: 1000;
+    }
+
+    #logo {
+        display: flex;
         gap: 20px;
         align-items: center;
-        z-index: 1000; /* Au-dessus de la carte Leaflet */
         background: #ffffff;
         padding: 10px 20px;
         border-radius: 8px;
@@ -69,6 +99,20 @@ body, html {
     }
 
     #logo img {
+        height: 100px;
+        width: auto;
+    }
+
+    #info {
+        display: flex;
+        align-items: center;
+        background: #ffffff;
+        padding: 10px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    #info img {
         height: 100px;
         width: auto;
     }

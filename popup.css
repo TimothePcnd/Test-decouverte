@@ -81,6 +81,13 @@
         line-height: 1.4;
         overflow-y: scroll;
         height: 340px;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+
+    .popup-text-scroll::-webkit-scrollbar {
+        display: none;
     }
 
     .popup-text-scroll-aoc {
@@ -89,6 +96,13 @@
         line-height: 1.4;
         overflow-y: scroll;
         height: 340px;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+
+    .popup-text-scroll-aoc::-webkit-scrollbar {
+        display: none;
     }
 
 
@@ -124,13 +138,51 @@
         height: 75px;
     }
 
+    /* =================== Partie information ======================= */
+
+    .popup-content-info{
+        display: flex;
+        flex-direction: column;
+        width: 700px;
+        background: white;
+    }
+
+    .popup-info{
+        padding: 30px 0 30px 30px;
+    }
+
+    .popup-info h2 {
+        margin: 0;
+        color: #333;
+        margin-top: 100px;
+        font-size: 46px;
+    }
+
+    .popup-text-info{
+        max-width: 600px;
+        font-size: 36px;
+        line-height: 1.4;
+    }
+
+    #logo-info{
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+        padding: 20px 0;
+    }
+
+    #logo-info img {
+        width: auto;
+        height: 180px;
+    }
+
     /* ======================== Bouton de fermeture ======================== */
     #popup-close-btn {
         position: absolute;
         background: transparent;
         border: none;
         font-size: 5rem;
-        color: #ffffff;
+        color: #000000;
         cursor: pointer;
         transition: color 0.3s ease;
         left: 20px;
@@ -153,7 +205,7 @@
         left: 50%;
         transform: translate(-50%, -50%);
         width: 70%;
-        max-width: 1100px;
+        max-width: 1200px;
     }
 
     /* L'image à gauche et le texte à droite */
@@ -191,6 +243,13 @@
         line-height: 1.4;
         overflow-y: scroll;
         height: 200px;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+
+    .popup-text-scroll::-webkit-scrollbar {
+        display: none;
     }
 
     .popup-text-scroll-aoc {
@@ -199,6 +258,13 @@
         line-height: 1.4;
         overflow-y: scroll;
         height: 150px;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+    }
+
+
+    .popup-text-scroll-aoc::-webkit-scrollbar {
+        display: none;
     }
 
     .popup-container-lien {
@@ -245,6 +311,49 @@
     .popup-logo-aoc img {
         width: auto;
         height: 45px;
+    }
+
+    #logo-info img {
+        width: auto;
+        height: 45px;
+    }
+
+    .popup-content-info{
+        background-color: #fff;
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        height: 400px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+
+    .popup-info{
+        padding: 30px 0 30px 30px;
+    }
+
+    .popup-info h2 {
+        margin: 0;
+        color: #333;
+        margin-top: 20px;
+        font-size: 32px;
+    }
+
+    .popup-text-info{
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    #logo-info{
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+        padding: 10px 0;
+    }
+
+    #logo-info img {
+        width: auto;
+        height: 80px;
     }
 
     /* ======================== Bouton de fermeture ======================== */
